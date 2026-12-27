@@ -1,0 +1,6 @@
+{
+  "name": "Mini Luxury Drive 3D",
+  "description": "Open-world 3D luxury mini supercar driving and racing game set in a modern skyscraper city.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
